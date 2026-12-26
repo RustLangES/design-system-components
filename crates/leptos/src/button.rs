@@ -17,11 +17,13 @@ pub fn Button(
     on_click: impl FnMut(MouseEvent) + 'static,
     #[prop(into, optional)] icon: Option<AnyView>,
     #[prop(into, optional)] label: Option<String>,
+    #[prop(into, optional)] disabled: Option<bool>,
+    #[prop(into, optional)] popovertarget: Option<String>,
 ) -> impl IntoView {
     let class = button_class(variant, class);
 
     view! {
-        <button class=class on:click=on_click>
+        <button class=class disabled=disabled on:click=on_click popovertarget=popovertarget>
             {(variant != Variant::Icon).then_some(label)}
             {icon.into_view()}
         </button>
