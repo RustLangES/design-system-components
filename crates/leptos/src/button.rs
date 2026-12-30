@@ -1,6 +1,6 @@
 use components_core::{BASE_CLASS, concat};
 use leptos::{ev::MouseEvent, prelude::*};
-use leptos::serde::{Deserialize,Serialize};
+use serde::{Deserialize, Serialize};
 
 #[derive(Default, Debug, PartialEq, Clone, Copy, Serialize, Deserialize)]
 pub enum Variant {

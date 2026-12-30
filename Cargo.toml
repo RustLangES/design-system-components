@@ -17,6 +17,7 @@ package = { version = "0.2.10" }
 
 [workspace.dependencies]
 components-core = { package = "rustlanges-components-core", version = "0.2", path = "./crates/core" }
+serde = "1"
 
 [dependencies]
 components-core = { package = "rustlanges-components-core", version = "*", path = "./crates/core" }

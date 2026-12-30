@@ -867,6 +867,7 @@ dependencies = [
  "chrono",
  "leptos",
  "rustlanges-components-core",
+ "serde",
  "tailwind_fuse",
 ]
 
