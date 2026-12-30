@@ -86,10 +86,10 @@ const hasErrors = computed(() => Object.keys(errors.value).length > 0);
 
 <template>
   <form
-    class="@container border-1 shadow-rb-black bg-light w-full max-w-xl rounded-xl border-black p-6 dark:bg-neutral-900"
+    class="shadow-rb-black bg-light @container w-full max-w-xl rounded-xl border-1 border-black p-6 dark:bg-neutral-900"
     @submit.prevent="handleSubmit"
   >
-    <div class="@md:grid-cols-2 grid grid-cols-1 gap-4">
+    <div class="grid grid-cols-1 gap-4 @md:grid-cols-2">
       <div>
         <input
           v-model="form.name"
@@ -127,7 +127,7 @@ const hasErrors = computed(() => Object.keys(errors.value).length > 0);
     <div class="mt-4">
       <div class="relative">
         <RsLocation
-          class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 transform text-gray-500 dark:text-gray-400"
+          class="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 transform text-gray-500 dark:text-gray-400"
         />
         <input
           v-model="form.location"
@@ -159,7 +159,7 @@ const hasErrors = computed(() => Object.keys(errors.value).length > 0);
     <div class="mt-6">
       <RsButton
         type="submit"
-        class="@md:w-fit @md:float-right w-full"
+        class="w-full @md:float-right @md:w-fit"
         :disabled="hasErrors"
       >
         {{ submitLabel }}
